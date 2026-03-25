@@ -1,0 +1,10 @@
+[telegram]
+bot_token = "YOUR_TELEGRAM_BOT_TOKEN"
+
+[commands]
+start = true
+help = true
+calc = true
+text2img = true
+screenshot = true
+machinestate = true
